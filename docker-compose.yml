@@ -1,0 +1,13 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: repair
+      POSTGRES_PASSWORD: repair
+      POSTGRES_DB: repair
+    ports: ["5433:5432"]
+    volumes: ["./queries:/queries:ro"]
+  mongo:
+    image: mongo:7
+    ports: ["27018:27017"]
+    volumes: ["./queries:/queries:ro"]

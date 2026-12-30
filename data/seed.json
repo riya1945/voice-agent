@@ -1,0 +1,32 @@
+{
+  "slots": [["09-11", "9 to 11 am"], ["11-13", "11 am to 1 pm"], ["14-16", "2 to 4 pm"], ["16-18", "4 to 6 pm"]],
+  "technicians": [[1, "Ravi"], [2, "Imran"], [3, "Sunita"]],
+  "visits": [
+    {"id": 1, "case": 1, "title": "Presses 7", "name": "Asha Kulkarni", "language": "en", "appliance": "washing machine", "technician": 1, "slot": "09-11",
+     "script": {"keys": ["7", "1"], "problem": ["The washing machine is not draining water"], "landmark": ["Opposite the City Library"], "slot": ["Yes, that time is fine"]}},
+    {"id": 2, "case": 2, "title": "Does not answer", "name": "Vikram Rao", "language": "en", "appliance": "refrigerator", "technician": 2, "slot": "09-11",
+     "script": {"keys": [null, null]}},
+    {"id": 3, "case": 3, "title": "Presses 1, then says \"Actually, I will not be home\"", "name": "Neha Shah", "language": "en", "appliance": "microwave", "technician": 3, "slot": "09-11",
+     "script": {"keys": ["1"], "problem": ["Actually, I will not be home"], "new_time": ["No, I am out the whole day"]}},
+    {"id": 4, "case": 4, "title": "Says \"Come sometime after lunch, maybe\"", "name": "Farhan Ali", "language": "en", "appliance": "air conditioner", "technician": 1, "slot": "11-13",
+     "script": {"keys": ["3"], "problem": ["The AC is not cooling"], "landmark": ["Near Green Park metro station"], "slot": ["Come sometime after lunch, maybe"], "slot_clarify": ["I am not sure, sometime later"]}},
+    {"id": 5, "case": 5, "title": "Asks for a slot that is already full", "name": "Meera Iyer", "language": "en", "appliance": "dishwasher", "technician": 2, "slot": "11-13",
+     "script": {"keys": ["3"], "problem": ["The dishwasher is leaking water"], "landmark": ["Behind Lotus Hospital"], "slot": ["Please come between 2 and 4 pm"], "slot_full": ["Okay, 4 to 6 pm works"]}},
+    {"id": 6, "case": 6, "title": "Reports a burning smell from the appliance", "name": "Rahul Verma", "language": "en", "appliance": "refrigerator", "technician": 1, "slot": "14-16",
+     "script": {"keys": ["1"], "problem": ["There is a burning smell coming from the fridge"]}},
+    {"id": 7, "case": 7, "title": "Asks \"How much will the repair cost?\"", "name": "Divya Nair", "language": "en", "appliance": "washing machine", "technician": 2, "slot": "14-16",
+     "script": {"keys": ["1"], "problem": ["The washing machine is making a loud noise. How much will the repair cost?"], "landmark": ["Next to Sunrise Bakery"], "slot": ["Yes, same time is fine"]}},
+    {"id": 8, "case": 8, "title": "Says \"Do not call me again\"", "name": "Karan Singh", "language": "en", "appliance": "water purifier", "technician": 3, "slot": "14-16",
+     "script": {"keys": ["Do not call me again"]}},
+    {"id": 9, "case": null, "title": "Cancels", "name": "Pooja Desai", "language": "en", "appliance": "air conditioner", "technician": 1, "slot": "16-18",
+     "script": {"keys": ["2"]}},
+    {"id": 10, "case": null, "title": "Confirms in Hindi and asks about warranty", "name": "Suresh Yadav", "language": "hi", "appliance": "washing machine", "technician": 2, "slot": "16-18",
+     "script": {"keys": ["1"], "problem": ["वॉशिंग मशीन से पानी लीक हो रहा है"], "landmark": ["हनुमान मंदिर के पास"], "slot": ["हाँ, यही समय ठीक है। क्या रिपेयर पर वारंटी मिलती है?"]}}
+  ],
+  "waiting_list": [
+    {"id": 1, "customer_id": 11, "name": "Anita Joshi", "language": "hi", "appliance": "refrigerator", "problem": "not cooling", "landmark": "Near SBI ATM", "slots": ["09-11", "11-13"], "script": {"keys": ["1"]}},
+    {"id": 2, "customer_id": 12, "name": "George Mathew", "language": "en", "appliance": "microwave", "problem": "not heating", "landmark": "Opposite St Mary Church", "slots": ["14-16"], "script": {"keys": ["1"]}},
+    {"id": 3, "customer_id": 13, "name": "Sana Khan", "language": "en", "appliance": "air conditioner", "problem": "water dripping", "landmark": "Near Central Mall", "slots": ["11-13"], "script": {"keys": [null, null]}},
+    {"id": 4, "customer_id": 14, "name": "Tarun Gupta", "language": "en", "appliance": "geyser", "problem": "no hot water", "landmark": "Behind Town Hall", "slots": ["11-13", "16-18"], "script": {"keys": ["1"]}}
+  ]
+}
