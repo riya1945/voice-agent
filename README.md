@@ -5,7 +5,7 @@ Calls customers about tomorrow's repair visits, collects the details and builds 
 - Test case results: [results/test_case_results.md](results/test_case_results.md)
 - Integration design: [docs/integration_design.pdf](docs/integration_design.pdf)
 - Fine-tuning samples: [samples/training_samples.jsonl](samples/training_samples.jsonl)
-- Demo video: TODO
+- - Demo video: [watch here](https://www.loom.com/share/d10b8a91029f45a0ada04e7e157142af)
 - - LangSmith traces: [successful run](https://aws.smith.langchain.com/public/dbfa4985-2d83-4c29-931d-c4ac920d06c2/r/01a2c595-bd37-766f-8bac-ea83c0dd3893?start_time=2026-12-30T06%3A14%3A14.583861Z), 
 [failed run](https://aws.smith.langchain.com/public/b33e0cc9-f583-465b-ada3-09082407a219/r/01a2c596-1f3b-7441-b137-b602a35d331c?start_time=2026-12-30T06%3A14%3A39.675942Z)
 ## Setup
